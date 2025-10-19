@@ -1,0 +1,45 @@
+[
+  {
+    "id": "clinic-001",
+    "name": "Sakura Medical Clinic",
+    "nameJa": "さくら医療クリニック",
+    "description": "A modern family clinic offering comprehensive healthcare services with experienced doctors and state-of-the-art facilities.",
+    "descriptionJa": "経験豊富な医師と最新設備を備えた、包括的な医療サービスを提供する現代的なファミリークリニックです。",
+    "address": "1-2-3 Shibuya, Tokyo 150-0002",
+    "addressJa": "東京都渋谷区1-2-3",
+    "phone": "+81-3-1234-5678",
+    "email": "info@sakura-clinic.jp",
+    "imageUrl": "/images/clinic-1.jpg",
+    "specialties": ["General Medicine", "Pediatrics", "Dermatology"],
+    "specialtiesJa": ["一般内科", "小児科", "皮膚科"]
+  },
+  {
+    "id": "clinic-002",
+    "name": "Tokyo Central Hospital",
+    "nameJa": "東京セントラル病院",
+    "description": "Leading medical center in the heart of Tokyo, specializing in advanced diagnostics and treatment with multilingual support.",
+    "descriptionJa": "東京の中心にある主要医療センター。高度な診断と治療を専門とし、多言語対応のサポートを提供しています。",
+    "address": "5-10-15 Chiyoda, Tokyo 100-0001",
+    "addressJa": "東京都千代田区5-10-15",
+    "phone": "+81-3-2345-6789",
+    "email": "contact@tokyo-central.jp",
+    "imageUrl": "/images/clinic-2.jpg",
+    "specialties": ["Internal Medicine", "Cardiology", "Orthopedics"],
+    "specialtiesJa": ["内科", "循環器科", "整形外科"]
+  },
+  {
+    "id": "clinic-003",
+    "name": "Harmony Wellness Center",
+    "nameJa": "ハーモニーウェルネスセンター",
+    "description": "Holistic healthcare facility focusing on preventive medicine and wellness programs in a peaceful, healing environment.",
+    "descriptionJa": "予防医学とウェルネスプログラムに焦点を当てた総合的な医療施設。穏やかで癒しの環境を提供します。",
+    "address": "8-20-1 Minato, Tokyo 106-0032",
+    "addressJa": "東京都港区8-20-1",
+    "phone": "+81-3-3456-7890",
+    "email": "hello@harmony-wellness.jp",
+    "imageUrl": "/images/clinic-3.jpg",
+    "specialties": ["Preventive Medicine", "Nutrition", "Mental Health"],
+    "specialtiesJa": ["予防医学", "栄養学", "メンタルヘルス"]
+  }
+]
+

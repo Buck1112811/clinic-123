@@ -1,0 +1,135 @@
+[
+  {
+    "id": "slot-001",
+    "clinicId": "clinic-001",
+    "date": "2025-10-25",
+    "startTime": "09:00",
+    "duration": 30,
+    "notes": "General checkup available",
+    "notesJa": "一般健康診断可能",
+    "status": "available",
+    "createdAt": "2025-10-19T10:00:00Z"
+  },
+  {
+    "id": "slot-002",
+    "clinicId": "clinic-001",
+    "date": "2025-10-25",
+    "startTime": "10:30",
+    "duration": 30,
+    "notes": "Pediatrics consultation",
+    "notesJa": "小児科相談",
+    "status": "available",
+    "createdAt": "2025-10-19T10:00:00Z"
+  },
+  {
+    "id": "slot-003",
+    "clinicId": "clinic-001",
+    "date": "2025-10-26",
+    "startTime": "14:00",
+    "duration": 45,
+    "notes": "Dermatology appointment",
+    "notesJa": "皮膚科予約",
+    "status": "available",
+    "createdAt": "2025-10-19T10:00:00Z"
+  },
+  {
+    "id": "slot-004",
+    "clinicId": "clinic-002",
+    "date": "2025-10-25",
+    "startTime": "11:00",
+    "duration": 60,
+    "notes": "Cardiology consultation with ECG",
+    "notesJa": "心電図検査付き循環器科診察",
+    "status": "available",
+    "createdAt": "2025-10-19T11:00:00Z"
+  },
+  {
+    "id": "slot-005",
+    "clinicId": "clinic-002",
+    "date": "2025-10-26",
+    "startTime": "09:30",
+    "duration": 30,
+    "notes": "General internal medicine",
+    "notesJa": "一般内科",
+    "status": "available",
+    "createdAt": "2025-10-19T11:00:00Z"
+  },
+  {
+    "id": "slot-006",
+    "clinicId": "clinic-002",
+    "date": "2025-10-27",
+    "startTime": "15:30",
+    "duration": 45,
+    "notes": "Orthopedic consultation",
+    "notesJa": "整形外科相談",
+    "status": "available",
+    "createdAt": "2025-10-19T11:00:00Z"
+  },
+  {
+    "id": "slot-007",
+    "clinicId": "clinic-003",
+    "date": "2025-10-25",
+    "startTime": "10:00",
+    "duration": 60,
+    "notes": "Wellness program introduction",
+    "notesJa": "ウェルネスプログラム紹介",
+    "status": "available",
+    "createdAt": "2025-10-19T12:00:00Z"
+  },
+  {
+    "id": "slot-008",
+    "clinicId": "clinic-003",
+    "date": "2025-10-26",
+    "startTime": "13:00",
+    "duration": 45,
+    "notes": "Nutrition counseling",
+    "notesJa": "栄養カウンセリング",
+    "status": "available",
+    "createdAt": "2025-10-19T12:00:00Z"
+  },
+  {
+    "id": "slot-009",
+    "clinicId": "clinic-003",
+    "date": "2025-10-27",
+    "startTime": "10:30",
+    "duration": 60,
+    "notes": "Mental health consultation",
+    "notesJa": "メンタルヘルス相談",
+    "status": "available",
+    "createdAt": "2025-10-19T12:00:00Z"
+  },
+  {
+    "id": "slot-010",
+    "clinicId": "clinic-001",
+    "date": "2025-10-28",
+    "startTime": "11:00",
+    "duration": 30,
+    "notes": "Follow-up appointment",
+    "notesJa": "フォローアップ予約",
+    "status": "available",
+    "createdAt": "2025-10-19T10:00:00Z"
+  },
+  {
+    "id": "slot-011",
+    "clinicId": "clinic-002",
+    "date": "2025-10-28",
+    "startTime": "14:30",
+    "duration": 45,
+    "notes": "Specialist consultation",
+    "notesJa": "専門医相談",
+    "status": "available",
+    "createdAt": "2025-10-19T11:00:00Z"
+  },
+  {
+    "id": "slot-012",
+    "clinicId": "clinic-003",
+    "date": "2025-10-29",
+    "startTime": "09:00",
+    "duration": 60,
+    "notes": "Preventive medicine screening",
+    "notesJa": "予防医学スクリーニング",
+    "status": "available",
+    "createdAt": "2025-10-19T12:00:00Z"
+  }
+]
+
